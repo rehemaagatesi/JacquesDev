@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-accent: #00ff99;
+  --color-accent-hover: #00e187;
+  
+  /* Theme variables mapped to CSS variables */
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-text-main: var(--text-main);
+  --color-text-dim: var(--text-dim);
+}
+
+:root {
+  --primary: #1c1c22;
+  --secondary: #27272c;
+  --text-main: #ffffff;
+  --text-dim: rgba(255, 255, 255, 0.6);
+}
+
+.light {
+  --primary: #f8f9fa;
+  --secondary: #ffffff;
+  --text-main: #1c1c22;
+  --text-dim: rgba(28, 28, 34, 0.6);
+}
+
+@layer base {
+  body {
+    @apply bg-primary text-text-main font-sans transition-colors duration-300;
+  }
+  .h1 {
+    @apply text-[48px] xl:text-[80px] leading-[1.1] font-semibold;
+  }
+  .h2 {
+    @apply text-[36px] xl:text-[48px] leading-[1.1] font-semibold;
+  }
+  .h3 {
+    @apply text-[24px] xl:text-[32px] leading-[1.1] font-semibold;
+  }
+}
+
+@layer utilities {
+  .text-outline {
+    -webkit-text-stroke: 1px var(--text-main);
+  }
+  .text-outline-hover {
+    -webkit-text-stroke: 1px #00ff99;
+  }
+}
