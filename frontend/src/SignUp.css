@@ -1,0 +1,273 @@
+:root {
+    --primary-color: #e0e5ec;
+    --shadow-light: #ffffff;
+    --shadow-dark: #a3b1c6;
+    --text-color: #4d4d4d;
+    --accent-color: #6b7b8c;
+    --error-color: #f72585;
+    --success-color: #4cc9f0;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .neumorphic-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--primary-color);
+    padding: 20px;
+  }
+  
+  .neumorphic-card {
+    background: var(--primary-color);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 
+      10px 10px 20px var(--shadow-dark),
+      -10px -10px 20px var(--shadow-light);
+    width: 100%;
+    max-width: 400px;
+    transition: all 0.3s ease;
+  }
+  
+  .neumorphic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 
+      15px 15px 30px var(--shadow-dark),
+      -15px -15px 30px var(--shadow-light);
+  }
+  
+  .neumorphic-header {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .neumorphic-title {
+    color: var(--accent-color);
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 700;
+    text-shadow: 
+      1px 1px 1px var(--shadow-light),
+      -1px -1px 1px var(--shadow-dark);
+  }
+  
+  .neumorphic-subtitle {
+    color: var(--text-color);
+    font-size: 14px;
+    opacity: 0.8;
+  }
+  
+  .neumorphic-alert {
+    background-color: var(--error-color);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 14px;
+    box-shadow: 
+      inset 3px 3px 6px rgba(0, 0, 0, 0.1),
+      inset -3px -3px 6px rgba(255, 255, 255, 0.1);
+  }
+  
+  .neumorphic-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .neumorphic-input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  
+  .input-icon {
+    position: absolute;
+    left: 15px;
+    color: var(--accent-color);
+    font-size: 16px;
+    z-index: 2;
+  }
+  
+  .neumorphic-input {
+    width: 100%;
+    padding: 15px 15px 15px 45px;
+    border: none;
+    border-radius: 15px;
+    background: var(--primary-color);
+    box-shadow: 
+      inset 5px 5px 10px var(--shadow-dark),
+      inset -5px -5px 10px var(--shadow-light);
+    font-size: 16px;
+    color: var(--text-color);
+    transition: all 0.3s ease;
+  }
+  
+  .neumorphic-input:focus {
+    outline: none;
+    box-shadow: 
+      inset 3px 3px 6px var(--shadow-dark),
+      inset -3px -3px 6px var(--shadow-light);
+  }
+  
+  .neumorphic-input::placeholder {
+    color: var(--shadow-dark);
+    opacity: 0.7;
+  }
+  
+  .password-toggle {
+    position: absolute;
+    right: 15px;
+    background: none;
+    border: none;
+    color: var(--accent-color);
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 2;
+  }
+  
+  .neumorphic-button {
+    padding: 15px;
+    border: none;
+    border-radius: 15px;
+    background: var(--primary-color);
+    box-shadow: 
+      5px 5px 10px var(--shadow-dark),
+      -5px -5px 10px var(--shadow-light);
+    color: var(--accent-color);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+  }
+  
+  .neumorphic-button:hover {
+    color: var(--text-color);
+    box-shadow: 
+      3px 3px 6px var(--shadow-dark),
+      -3px -3px 6px var(--shadow-light);
+  }
+  
+  .neumorphic-button:active {
+    box-shadow: 
+      inset 3px 3px 6px var(--shadow-dark),
+      inset -3px -3px 6px var(--shadow-light);
+  }
+  
+  .neumorphic-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+  }
+  
+  .spinner {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    border-top-color: var(--accent-color);
+    animation: spin 1s ease-in-out infinite;
+    margin-right: 8px;
+  }
+  
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  
+  .neumorphic-footer {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .neumorphic-link {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .neumorphic-link:hover {
+    text-decoration: underline;
+  }
+  
+  .link-icon {
+    margin-right: 8px;
+  }
+  
+  .password-strength {
+    width: 100%;
+    margin-top: 5px;
+  }
+  
+  .strength-indicator {
+    height: 6px;
+    background-color: var(--shadow-dark);
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 3px;
+    box-shadow: inset 2px 2px 4px var(--shadow-dark);
+  }
+  
+  .strength-bar {
+    height: 100%;
+    width: 0%;
+    transition: width 0.3s, background-color 0.3s;
+  }
+  
+  .strength-indicator.weak .strength-bar {
+    width: 25%;
+    background-color: var(--error-color);
+  }
+  
+  .strength-indicator.moderate .strength-bar {
+    width: 50%;
+    background-color: #f39c12;
+  }
+  
+  .strength-indicator.good .strength-bar {
+    width: 75%;
+    background-color: #3498db;
+  }
+  
+  .strength-indicator.strong .strength-bar {
+    width: 100%;
+    background-color: var(--success-color);
+  }
+  
+  .strength-text {
+    color: var(--text-color);
+    font-size: 12px;
+    display: block;
+    text-align: right;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 480px) {
+    .neumorphic-card {
+      padding: 30px 20px;
+    }
+    
+    .neumorphic-title {
+      font-size: 22px;
+    }
+    
+    .neumorphic-input {
+      padding: 12px 12px 12px 40px;
+    }
+    
+    .neumorphic-button {
+      padding: 12px;
+    }
+  }

@@ -1,0 +1,35 @@
+.user-profile.profile-centered {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.profile-image-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.profile-pic-circle {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e0e5ec;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    background: #f5f6fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    color: #6b7b8c;
+    font-weight: bold;
+}
+
+.profile-username {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #4d4d4d;
+}
